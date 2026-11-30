@@ -115,3 +115,5 @@ No hay uno oficial, pero tonos como el #C62828 (rojo vivo) o el #8E1B1B (rojo os
 ## Crea tu propia paleta de Navidad
 
 Abre cualquiera de estas paletas en el [generador de JANAPAINT](/), bloquea los colores que más te gusten y genera el resto hasta encontrar tu Navidad ideal. Y si tienes una foto de un rincón navideño que te encanta, puedes [sacar sus colores](/colores-de-una-imagen/) y usarlos como inspiración.
+
+Si estás preparando las fiestas, tienes también ideas para [los colores del árbol de Navidad](/blog/colores-arbol-de-navidad/) y para [la fiesta de Nochevieja](/blog/colores-nochevieja/).
