@@ -74,6 +74,8 @@ Una paleta monocromática, del agua más clara a la más profunda. Si te gustan 
 
 Abre el [generador de paletas](/) y busca colores alrededor del `#85CED1`. Si encuentras una combinación que te guste, guárdala o compártela. Y si buscas más ideas con colores parecidos, tienes [qué colores combinan con el azul](/blog/colores-que-combinan-con-el-azul/) y [con el verde](/blog/colores-que-combinan-con-el-verde/).
 
+¿Y las marcas de pintura? También han elegido su color de 2027, y casi todas apuestan por el verde. Los tienes todos en [los colores del año 2027](/blog/colores-del-ano-2027/).
+
 ## Fuentes
 
 - Pantone, [Color of the Year](https://www.pantone.com/color-of-the-year)
