@@ -152,6 +152,22 @@ const HEAD_COMMON = `<meta name="theme-color" content="#ffffff">
 <meta name="twitter:card" content="summary_large_image">
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script>
 <script defer src="/_vercel/insights/script.js"></script>${CFG.googleVerification ? `\n<meta name="google-site-verification" content="${esc(CFG.googleVerification)}">` : ""}`;
+/* ---------- AdSense (se activa al rellenar "adsense" en site.config.json con el ca-pub-...) ---------- */
+const ADS = /^ca-pub-\d{10,20}$/.test(CFG.adsense || "") ? CFG.adsense : "";
+const ADS_HEAD = ADS ? `\n<meta name="google-adsense-account" content="${ADS}">\n<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADS}" crossorigin="anonymous"></script>` : "";
+const COOKIE_LINK = ADS ? ` · <a href="#" onclick="window.googlefc=window.googlefc||{};googlefc.callbackQueue=googlefc.callbackQueue||[];googlefc.callbackQueue.push(function(){googlefc.showRevocationMessage()});return false">Configurar cookies</a>` : "";
+Object.assign(CFG, ADS ? {
+  cookiesIntro: "En JANAPAINT queremos ser claros: **mostramos anuncios de Google en el blog para recaudar dinero para una ONG que protege a los hipopótamos**, y esos anuncios usan cookies. **Solo las usamos si nos das permiso** en el aviso que aparece al entrar. Aquí te explicamos qué guardamos en tu navegador y por qué.",
+  cookiesAds: "### Publicidad (solo con tu permiso)\n\nPara recaudar dinero que donaremos a una ONG que protege a los hipopótamos, JANAPAINT muestra anuncios de **Google AdSense**. Google y sus socios pueden usar cookies e identificadores para mostrar los anuncios, medir cuántas veces se ven y, solo si lo aceptas, personalizarlos según tus intereses.\n\n**Antes de usar estas cookies te pedimos permiso** con un aviso gestionado por Google. Puedes aceptar, rechazar o elegir qué permites, y **cambiar tu elección cuando quieras** desde el enlace «Configurar cookies» al pie de cada página. Si las rechazas, puede que sigas viendo anuncios, pero no personalizados.\n\nMás información: [cómo usa Google la información de los sitios que usan sus servicios](https://policies.google.com/technologies/partner-sites?hl=es) y [tu configuración de anuncios de Google](https://adssettings.google.com).",
+  privacyAdsProvider: "\n- **Google AdSense:** muestra anuncios en la web. Si lo aceptas en el aviso de cookies, Google puede usar cookies e identificadores para personalizarlos. Más información en la [política de privacidad de Google](https://policies.google.com/privacy?hl=es).",
+  privacyCookies: "Mostramos anuncios de Google, que **solo usan cookies de publicidad si nos das permiso** en el aviso que aparece al entrar; puedes cambiar tu elección desde «Configurar cookies» al pie de la página. Para contar visitas usamos una analítica anónima sin cookies, y el almacenamiento de tu navegador para mantener tu sesión iniciada.",
+} : {
+  cookiesIntro: "En JANAPAINT queremos ser claros: **ahora mismo no usamos cookies de publicidad, de seguimiento ni de análisis**. Por eso no te mostramos ningún aviso para aceptar cookies. Aun así, te explicamos qué guardamos en tu navegador y por qué.",
+  cookiesAds: "",
+  privacyAdsProvider: "",
+  privacyCookies: "No usamos cookies de publicidad ni de seguimiento. Para contar visitas usamos una analítica anónima sin cookies. Solo usamos el almacenamiento de tu navegador para mantener tu sesión iniciada. Es técnicamente necesario para que la cuenta funcione.",
+});
+
 const FONTS = `<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=DM+Mono:wght@500&display=swap" rel="stylesheet">`;
 const cover = (cs, p) => p && p.image ? `<div class="cover img">${imgTag(p.image, p.imageAlt || p.title)}</div>` : `<div class="cover">${cs.map(c => `<span style="background:${c}"></span>`).join("")}</div>`;
@@ -174,7 +190,7 @@ const header = `<header><div class="wrap bar">
   <a class="brand" href="/" aria-label="JANAPAINT, inicio"><img src="/assets/logo.png" alt="JANAPAINT" width="640" height="291"></a>
   <nav><a class="navlink" href="/">Generador</a><a class="navlink" href="/colores-de-una-imagen/"><span class="nav-long">Colores de una foto</span><span class="nav-short">Foto</span></a><a class="navlink" href="/blog/">Blog</a></nav>
 </div></header>`;
-const footer = `<footer><div class="wrap"><img src="/assets/logo.png" alt="JANAPAINT" width="640" height="291"><span><a href="/colores-corporativos/">Colores corporativos</a> · <a href="/blog/">Blog</a> · <a href="/sobre/">Sobre JANAPAINT</a> · <a href="/privacidad/">Privacidad</a> · <a href="/cookies/">Cookies</a> · © ${new Date().getFullYear()} JANAPAINT</span></div></footer>`;
+const footer = `<footer><div class="wrap"><img src="/assets/logo.png" alt="JANAPAINT" width="640" height="291"><span><a href="/colores-corporativos/">Colores corporativos</a> · <a href="/blog/">Blog</a> · <a href="/sobre/">Sobre JANAPAINT</a> · <a href="/privacidad/">Privacidad</a> · <a href="/cookies/">Cookies</a>${COOKIE_LINK} · © ${new Date().getFullYear()} JANAPAINT</span></div></footer>`;
 // Google shows ~60 characters of a title: add the brand only when it fits.
 const pageTitle = (t) => (t.length + 12 <= 64 ? `${t} | JANAPAINT` : t);
 const jsonld = o => JSON.stringify(o).replace(/</g, "\\u003c");
@@ -188,7 +204,7 @@ function page({ title, description, canonical, ogImage, ogType = "website", body
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${canonical}">
-${HEAD_COMMON}
+${HEAD_COMMON}${ADS_HEAD}
 <meta property="og:type" content="${ogType}">
 <meta property="og:url" content="${canonical}">
 <meta property="og:title" content="${esc(title)}">
@@ -227,7 +243,8 @@ const home = fs.readFileSync(path.join(ROOT, "src/home.html"), "utf8")
   .replaceAll("{{SITE}}", SITE)
   .replace("{{SUPABASE_URL}}", CFG.supabaseUrl || "")
   .replace("{{SUPABASE_KEY}}", CFG.supabaseKey || "")
-  .replace("{{HEAD_COMMON}}", HEAD_COMMON)
+  .replace("{{HEAD_COMMON}}", HEAD_COMMON + ADS_HEAD)
+  .replace("{{COOKIE_LINK}}", COOKIE_LINK)
   .replace("{{JSONLD_HOME}}", jsonld({
     "@context": "https://schema.org",
     "@graph": [
@@ -311,7 +328,7 @@ for (const f of fs.readdirSync(path.join(ROOT, "pages")).filter(f => f.endsWith(
   const m = src.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n([\s\S]*)$/);
   const meta = Object.fromEntries(m[1].split(/\r?\n/).map(l => [l.slice(0, l.indexOf(":")).trim(), l.slice(l.indexOf(":") + 1).trim()]));
   const slug = path.basename(f, ".md");
-  const fill = s => s.replace(/\{\{(\w+)\}\}/g, (x, k) => CFG[k] || `[${k} pendiente]`);
+  const fill = s => s.replace(/\{\{(\w+)\}\}/g, (x, k) => (k in CFG ? CFG[k] : `[${k} pendiente]`));
   const url = `${SITE}/${slug}/`;
   PAGES.push({ url, lastmod: meta.updated || TODAY });
   const PA = meta.author && CFG.authors ? CFG.authors[meta.author] : null;
@@ -356,6 +373,7 @@ write(path.join(DIST, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
 ${urls.map(u => `  <url><loc>${u.loc}</loc><lastmod>${u.lastmod}</lastmod></url>`).join("\n")}
 </urlset>
 `);
+if (ADS) write(path.join(DIST, "ads.txt"), `google.com, ${ADS.replace("ca-", "")}, DIRECT, f08c47fec0942fa0\n`);
 write(path.join(DIST, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
 write(path.join(DIST, "blog/feed.xml"), `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel>

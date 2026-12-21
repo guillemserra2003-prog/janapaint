@@ -1,10 +1,10 @@
 ---
 title: Política de cookies
-description: Qué cookies y qué almacenamiento usa JANAPAINT en tu navegador y para qué. Sin cookies de publicidad ni de seguimiento.
+description: Qué cookies y qué almacenamiento usa JANAPAINT en tu navegador, para qué sirven y cómo puedes gestionarlas.
 updated: 2026-11-11
 ---
 
-En JANAPAINT queremos ser claros: **ahora mismo no usamos cookies de publicidad, de seguimiento ni de análisis**. Por eso no te mostramos ningún aviso para aceptar cookies. Aun así, te explicamos qué guardamos en tu navegador y por qué.
+{{cookiesIntro}}
 
 ## Qué son las cookies
 
@@ -23,6 +23,8 @@ Este almacenamiento es **imprescindible** para que funcionen las funciones que t
 ### Medición de visitas (sin cookies)
 
 Para saber cuántas personas visitan la web y qué páginas leen usamos **Vercel Web Analytics**, que funciona **sin cookies** y de forma anónima y agregada: vemos, por ejemplo, cuántas visitas tuvo un artículo o desde qué país aproximado nos leen, pero no quién eres.
+
+{{cookiesAds}}
 
 ### Servicios de terceros
 
