@@ -91,7 +91,7 @@ El negro, el blanco y el azul marino son las combinaciones más seguras. Para fi
 
 ### ¿El dorado combina con el plateado?
 
-Puede, pero con cuidado: mejor que uno de los dos domine claramente y el otro sea solo un detalle.
+Puede, pero con cuidado: mejor que uno de los dos domine claramente y el otro sea solo un detalle. Lo explicamos en [qué colores combinan con el plateado](/blog/colores-que-combinan-con-el-plateado/).
 
 ### ¿Cuál es el código HEX del dorado?
 
@@ -99,4 +99,4 @@ No hay uno solo. El "gold" de la web es #FFD700, muy amarillo. Para un dorado m�
 
 ## Encuentra tu combinación con dorado
 
-Abre cualquiera de estas paletas en el [generador de JANAPAINT](/), bloquea el dorado y pulsa la barra espaciadora para descubrir nuevas combinaciones. Para estas fiestas tienes también [colores navideños](/blog/colores-navidenos-paletas-navidad/) y [colores de Nochevieja](/blog/colores-nochevieja/). Y el resto de la serie: qué colores combinan con el [azul](/blog/colores-que-combinan-con-el-azul/), el [verde](/blog/colores-que-combinan-con-el-verde/), el [rosa](/blog/colores-que-combinan-con-el-rosa/), el [gris](/blog/colores-que-combinan-con-el-gris/), el [beige](/blog/colores-que-combinan-con-el-beige/), el [negro](/blog/colores-que-combinan-con-el-negro/), el [marrón](/blog/colores-que-combinan-con-el-marron/), el [amarillo](/blog/colores-que-combinan-con-el-amarillo/), el [rojo](/blog/colores-que-combinan-con-el-rojo/), el [morado](/blog/colores-que-combinan-con-el-morado/), el [naranja](/blog/colores-que-combinan-con-el-naranja/), el [blanco](/blog/colores-que-combinan-con-el-blanco/) y el [turquesa](/blog/colores-que-combinan-con-el-turquesa/).
+Abre cualquiera de estas paletas en el [generador de JANAPAINT](/), bloquea el dorado y pulsa la barra espaciadora para descubrir nuevas combinaciones. Para estas fiestas tienes también [colores navideños](/blog/colores-navidenos-paletas-navidad/) y [colores de Nochevieja](/blog/colores-nochevieja/). Y el resto de la serie: qué colores combinan con el [azul](/blog/colores-que-combinan-con-el-azul/), el [verde](/blog/colores-que-combinan-con-el-verde/), el [rosa](/blog/colores-que-combinan-con-el-rosa/), el [gris](/blog/colores-que-combinan-con-el-gris/), el [beige](/blog/colores-que-combinan-con-el-beige/), el [negro](/blog/colores-que-combinan-con-el-negro/), el [marrón](/blog/colores-que-combinan-con-el-marron/), el [amarillo](/blog/colores-que-combinan-con-el-amarillo/), el [rojo](/blog/colores-que-combinan-con-el-rojo/), el [morado](/blog/colores-que-combinan-con-el-morado/), el [naranja](/blog/colores-que-combinan-con-el-naranja/), el [blanco](/blog/colores-que-combinan-con-el-blanco/), el [turquesa](/blog/colores-que-combinan-con-el-turquesa/) y el [plateado](/blog/colores-que-combinan-con-el-plateado/).

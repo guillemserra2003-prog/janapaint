@@ -138,4 +138,4 @@ Abre cualquiera de estas paletas en el [generador de JANAPAINT](/), bloquea tu n
 
 Tienes también las guías de qué colores combinan con el [azul](/blog/colores-que-combinan-con-el-azul/), el [verde](/blog/colores-que-combinan-con-el-verde/), el [rosa](/blog/colores-que-combinan-con-el-rosa/), el [gris](/blog/colores-que-combinan-con-el-gris/), el [beige](/blog/colores-que-combinan-con-el-beige/), el [negro](/blog/colores-que-combinan-con-el-negro/), el [marrón](/blog/colores-que-combinan-con-el-marron/), el [amarillo](/blog/colores-que-combinan-con-el-amarillo/), el [rojo](/blog/colores-que-combinan-con-el-rojo/) y el [morado](/blog/colores-que-combinan-con-el-morado/).
 
-Nuevos en la serie: qué colores combinan con el [blanco](/blog/colores-que-combinan-con-el-blanco/), el [dorado](/blog/colores-que-combinan-con-el-dorado/) y el [turquesa](/blog/colores-que-combinan-con-el-turquesa/).
+Nuevos en la serie: qué colores combinan con el [blanco](/blog/colores-que-combinan-con-el-blanco/), el [dorado](/blog/colores-que-combinan-con-el-dorado/), el [turquesa](/blog/colores-que-combinan-con-el-turquesa/) y el [plateado](/blog/colores-que-combinan-con-el-plateado/).
