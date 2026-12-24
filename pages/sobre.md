@@ -24,4 +24,4 @@ Intentamos que cada artículo sea útil y fiable: datos comprobados, fuentes enl
 
 ## Contacto
 
-Puedes escribirme a [{{contactEmail}}](mailto:{{contactEmail}}).
+Puedes escribirme a [{{contactEmail}}](mailto:{{contactEmail}}) o ver todas las formas de contacto en la página de [contacto](/contacto/).
