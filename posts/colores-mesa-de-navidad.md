@@ -104,3 +104,5 @@ Mantel neutro, servilletas de un solo color, unas velas y ramas verdes en el cen
 ## Crea la paleta de tu mesa
 
 Abre cualquiera de estas paletas en el [generador de JANAPAINT](/), bloquea el color de tu vajilla o de tu mantel y genera el resto hasta encontrar tu combinación. Tienes más ideas para estas fiestas en [colores navideños](/blog/colores-navidenos-paletas-navidad/), [colores para el árbol de Navidad](/blog/colores-arbol-de-navidad/) y [colores de Nochevieja](/blog/colores-nochevieja/).
+
+Y para inspirarte en lo que hay en el plato: [paletas de colores inspiradas en la cena de Navidad](/blog/paletas-cena-de-navidad/).
