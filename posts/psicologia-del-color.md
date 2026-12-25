@@ -123,3 +123,5 @@ No. El blanco, el rojo o el amarillo, por ejemplo, tienen significados muy disti
 Si quieres profundizar, te puede interesar nuestra guía de [colores cálidos y fríos](/blog/colores-calidos-y-frios/), la de [cómo elegir los colores de un logotipo](/blog/colores-para-logotipo/) o nuestras ideas de [colores corporativos](/colores-corporativos/).
 
 Y si quieres encontrar tu paleta, abre el [generador de JANAPAINT](/) y pulsa la barra espaciadora hasta que una te haga sentir justo lo que buscas.
+
+Si te organizas con colores, quizá te interese también [cómo organizar tu agenda con un código de colores](/blog/codigo-de-colores-agenda/).
